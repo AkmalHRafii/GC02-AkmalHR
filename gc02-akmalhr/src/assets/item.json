@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "description": "Gaming",
+        "price": 20000000,
+        "stock": 5,
+        "imageUrl": "https://www.jktgadget.com/wp-content/uploads/2024/03/ASUS-ROG-STRIX-G614JVR-4.jpg",
+        "category": "Gadged"
+    },
+    {
+        "id": 2,
+        "name": "Laptop",
+        "description": "Kerja",
+        "price": 5000000,
+        "stock": 5,
+        "imageUrl": "https://images.tokopedia.net/img/JFrBQq/2024/1/16/4b9cc476-f5fc-45ee-a469-8b077a51d5e7.jpg",
+        "category": "Gadged"
+    },
+    {
+        "id": 3,
+        "name": "PC",
+        "description": "Gaming",
+        "price": 50000000,
+        "stock": 5,
+        "imageUrl": "https://images-cdn.ubuy.co.id/69392b50e963d1882e02bbea-skytech-prism-ii-gaming-pc-desktop-amd.jpg",
+        "category": "Gadged"
+    },
+    {
+        "id": 4,
+        "name": "TV",
+        "description": "Smart TV",
+        "price": 20000000,
+        "stock": 5,
+        "imageUrl": "https://www.smarttech-tv.com/image/cache/catalog/65_E1_4K_UHD_And/65E1_4K_AndroidTV_Front-700x500.jpg",
+        "category": "Elektronik"
+    },
+    {
+        "id": 5,
+        "name": "Kulkas",
+        "description": "2 pintu",
+        "price": 3000000,
+        "stock": 5,
+        "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/93/MTA-133117940/lg_kulkas-lg-side-by-side-2-pintu-gc-x257cqes-635-l-inverter-_full01.jpg",
+        "category": "Elektronik"
+    },
+    {
+        "id": 6,
+        "name": "Komik",
+        "description": "Fantasy",
+        "price": 80000,
+        "stock": 20,
+        "imageUrl": "https://cdn.kdkw.jp/cover_1000/322410/322410000340.webp",
+        "category": "Hobby"
+    },
+    {
+        "id": 7,
+        "name": "Komik",
+        "description": "Shoujo",
+        "price": 80000,
+        "stock": 15,
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/id/0/02/KaichouwaMaidSama_vol01_Cover.jpg",
+        "category": "Hobby"
+    },
+    {
+        "id": 8,
+        "name": "Komik",
+        "description": "Mistery",
+        "price": 80000,
+        "stock": 15,
+        "imageUrl": "https://wafuu.com/cdn/shop/files/detective-conan-manga-book-106-667862_540x.jpg?v=1731079810",
+        "category": "Hobby"
+    },
+    {
+        "id": 9,
+        "name": "Komik",
+        "description": "Love-Comedy",
+        "price": 80000,
+        "stock": 35,
+        "imageUrl": "https://m.media-amazon.com/images/M/MV5BYjMwMzczZTQtNjhlOS00YWM3LWI2MjAtM2IxNTI0YWQxY2JjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "category": "Hobby"
+    },
+    {
+        "id": 10,
+        "name": "CSM Decadriver",
+        "description": "CSM Decadriver ver. 2.0",
+        "price": 4450000,
+        "stock": 5,
+        "imageUrl": "https://kyoucdn.id/items/98023-complete-selection-modification-csm-decadriver-ver2-kamen-rider-decade-607253485.jpg.webp",
+        "category": "Hobby"
+    },
+    {
+        "id": 11,
+        "name": "CSM Faiz Gear",
+        "description": "CSM Faiz Gear & Axel Ver 2",
+        "price": 15450000,
+        "stock": 5,
+        "imageUrl": "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/1/26/44e60c4c-0f1b-4cab-beac-0b0abc20523b.jpg~tplv-aphluv4xwc-resize-jpeg:700:0.jpeg?lk3s=0ccea506&x-expires=1770730030&x-signature=672cvClJfmXAPkW9VqK%2BGrpFCfE%3D&x-signature-webp=PmlYe0Ipu6UAh%2F4UMU%2BXykaUhPg%3D",
+        "category": "Hobby"
+    }
+]
