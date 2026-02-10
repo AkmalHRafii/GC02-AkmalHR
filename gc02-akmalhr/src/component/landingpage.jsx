@@ -5,6 +5,6 @@ let data = JSON.parse(await fs.readFile("./gc02-akmalhr/src/assets/item.json")).
     return el
 })
 
-function pubsite() {
+function Pubsite() {
     
 }
