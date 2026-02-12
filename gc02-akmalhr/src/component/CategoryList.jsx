@@ -1,3 +1,6 @@
+import axios from "axios"
+
+
 function Category() {
     return (
         <>
@@ -21,3 +24,5 @@ function Category() {
         </>
     )
 }
+
+export default Category
