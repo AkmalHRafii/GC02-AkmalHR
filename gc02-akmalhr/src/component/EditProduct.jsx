@@ -1,4 +1,5 @@
 import axios from "axios"
+import Toastify from 'toastify-js'
 
 function EditProduct( {product}) {
     const [name, setName] = useState(``)
@@ -42,3 +43,5 @@ function EditProduct( {product}) {
         </>
     )
 }
+
+export default EditProduct
