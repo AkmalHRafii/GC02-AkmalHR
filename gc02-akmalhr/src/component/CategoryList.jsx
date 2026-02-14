@@ -1,8 +1,31 @@
 import axios from "axios"
+import { useEffect, useState } from "react"
 import NavBar from "./Navbar"
+import baseUrl from "../assets/url"
 
 
 function Category() {
+    const [category, setCategory] = useState([])
+
+    async function fetchCategory() {
+        try {
+            
+            const { data } = await axios.get(`${baseUrl}/category`, {
+                headers: {
+                    Authorization: `Bearer ${localStorage.access_token}`
+                }
+            })
+            setCategory(data.categories)
+            
+            console.log(data.categories)
+        } catch (error) {
+            console.log(error)
+        } 
+    }
+    useEffect(() => {
+        fetchCategory()
+    },[])
+
     return (
         <>
             <NavBar />
@@ -14,18 +37,14 @@ function Category() {
                             <th className="border-2">No</th>
                             <th>Category</th>
                         </tr>
-                        <tr className="border-2">
-                            <td className="border-2 text-center">1</td>
-                            <td className=" text-center">Elektronik</td>
-                        </tr>
-                        <tr className="border-2">
-                            <td className="border-2 text-center">2</td>
-                            <td className=" text-center">Gadged</td>
-                        </tr>
-                        <tr className="border-2">
-                            <td className="border-2 text-center">3</td>
-                            <td className=" text-center">Hobby</td>
-                        </tr>
+                        {category.map((category) => {
+                                return (
+                                    <tr key={category.id}>
+                                        <td className="border-2">{category.id}</td>
+                                        <td className="border-2">{category.name}</td>
+                                    </tr>
+                                )
+                            })}
                     </table>
                 </div>
             </div>

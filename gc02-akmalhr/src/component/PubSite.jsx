@@ -92,7 +92,7 @@ function Pubsite() {
             }
             <nav className="flex justify-center items-center gap-x-2">
                 <button type="button" className="flex justify-center items-center" onClick={prevP} disabled={currentPage <= 1 ? true : false}><span>Prev</span></button>
-                <div>
+                <div className="flex justify-center items-center gap-x-2">
                     {pages.map((page) => {
                         return (
                             <div key={page}>

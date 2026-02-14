@@ -8,6 +8,7 @@ import Detail from './component/PubDetail';
 import EditProduct from './component/EditProduct';
 import AddStaff from './component/addStaff';
 import Category from './component/CategoryList';
+import ProductImage from './component/UploadImage';
 
 
 function App() {
@@ -20,11 +21,12 @@ function App() {
           <Route path='/login' element={<Login />} />
           <Route element={<BaseLayout />} />
             <Route path='/' element={<Pubsite />} />
-            <Route path='/detail:id' element={<Detail />} />
+            <Route path='/:id' element={<Detail />} />
             <Route path='/product' element={<Product />} />
             <Route path='/category' element={<Category />} />
             <Route path='/product/add' element={<AddProduct />} />
             <Route path='/product/edit/:id' element={<EditProduct />} />
+            <Route path='/product/:id/upload' element={<ProductImage />} />
             <Route path='/user/add' element={<AddStaff />} />
         </Routes>
       </BrowserRouter>
