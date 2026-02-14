@@ -10,7 +10,7 @@ function AddStaff() {
     async function handleLogin(e) {
         e.preventDevault()
         try {
-            const { data } = await axios.post(`http://sub.00batsu.online/user/register`, { email, password })
+            const { data } = await axios.post(`http://sub.00batsu.online/user/adduser`, { email, password })
 
             Toastify({
                 text: "Success Add New Staff",
