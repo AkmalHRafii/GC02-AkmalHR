@@ -24,11 +24,28 @@ function NavBar() {
     return (
         <>
             <h1>Branded Things</h1>
-            <nav className="flex p-2">
+            {!localStorage.access_token ? (
+                <nav className="flex p-2">
                 <div>
                     <NavLink to="/">
                         <span className="p-2 hover:bg-emerald-100 rounded-md">Home</span>
                     </NavLink>
+                    <NavLink to="/login">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Log in</span>
+                    </NavLink>
+                </div>
+            </nav>
+            ) : (
+                <nav className="flex p-2">
+                <div>
+                    <NavLink to="/">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Home</span>
+                    </NavLink>
+                    {/* <NavLink to="/login">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Log in</span>
+                    </NavLink> */}
+                </div>
+                <div>
                     <NavLink to="/product">
                         <span className="p-2 hover:bg-emerald-100 rounded-md">Product</span>
                     </NavLink>
@@ -38,16 +55,42 @@ function NavBar() {
                     <NavLink to="/product/add">
                         <span className="p-2 hover:bg-emerald-100 rounded-md">Add Product</span>
                     </NavLink>
-                </div>
-                <div>
-                    <NavLink to="/login">
-                        <span className="p-2 hover:bg-emerald-100 rounded-md">Log in</span>
+                    <NavLink to="/user/add">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Add Staff</span>
                     </NavLink>
                     <a onClick={handleLogout}>
                         <span className="p-2 hover:bg-emerald-100 rounded-md">Log Out</span>
                     </a>
                 </div>
             </nav>
+            )}
+            {/* <nav className="flex p-2">
+                <div>
+                    <NavLink to="/">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Home</span>
+                    </NavLink>
+                    <NavLink to="/login">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Log in</span>
+                    </NavLink>
+                </div>
+                <div>
+                    <NavLink to="/product">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Product</span>
+                    </NavLink>
+                    <NavLink to="/category">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Category</span>
+                    </NavLink>
+                    <NavLink to="/product/add">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Add Product</span>
+                    </NavLink>
+                    <NavLink to="/user/add">
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Add Product</span>
+                    </NavLink>
+                    <a onClick={handleLogout}>
+                        <span className="p-2 hover:bg-emerald-100 rounded-md">Log Out</span>
+                    </a>
+                </div>
+            </nav> */}
         </>
     )
 }

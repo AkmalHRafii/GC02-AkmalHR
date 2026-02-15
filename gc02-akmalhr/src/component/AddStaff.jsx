@@ -3,6 +3,7 @@ import { useState } from "react"
 import { NavLink, useNavigate } from "react-router"
 import Toastify from 'toastify-js'
 import baseUrl from "../assets/url"
+import NavBar from "./Navbar"
 
 
 function AddStaff() {
@@ -51,6 +52,7 @@ function AddStaff() {
 
     return (
         <>
+            <NavBar />
             <div className="h-screen justify-center items-center flex bg-neutral-300">
                 <div className="border-b-black border-2 h-70 rounded-md p-3 bg-amber-700">
                     <form onSubmit={handleLogin}>
