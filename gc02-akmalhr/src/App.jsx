@@ -6,7 +6,7 @@ import Product from './component/ProductList';
 import AddProduct from './component/AddProduct';
 import Detail from './component/PubDetail';
 import EditProduct from './component/EditProduct';
-import AddStaff from './component/addStaff';
+import AddStaff from './component/AddStaff';
 import Category from './component/CategoryList';
 import ProductImage from './component/UploadImage';
 
